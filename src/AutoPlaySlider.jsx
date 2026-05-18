@@ -2,13 +2,13 @@ import React from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css"; // Swiper core CSS
 import "swiper/css/autoplay"; 
-import jump from "./assets/image/jump.jpg";
-import hands from "./assets/image/hands.jpg"; 
-import woman from "./assets/image/woman.jpg"; 
+import jump from "./assets/image/jump.avif";
+import hands from "./assets/image/hands.avif"; 
+import woman from "./assets/image/woman.avif"; 
 
-// import preview from "./assets/image/preview.png";
+import preview from "./assets/image/preview.avif";
 
-import money from "./assets/image/money.jpg";
+import money from "./assets/image/money.avif";
 
 // import the Autoplay module
 import { Autoplay } from "swiper/modules";
